@@ -12,21 +12,23 @@ Brain.exe is a desktop study platform where students can upload/share work, comm
 - **Real-time updates** — collaborative presence where it matters
 
 ## 🧱 Tech Stack
-- **Frontend/Desktop:** Electron.js
-- **Backend:** Node.js (Express or similar)
-- **Database:** PostgreSQL
-- **Realtime/Media:** WebRTC
-- **AI:** OpenAI API
-- **Collab/Dev:** VS Code Live Share, GitHub
+- **Frontend/Desktop:** Electron.js  
+- **Backend:** Node.js (Express or similar)  
+- **Database:** PostgreSQL  
+- **Realtime/Media:** WebRTC  
+- **AI:** OpenAI API  
+- **Collab/Dev:** VS Code Live Share, GitHub  
 
-## 📦 Project Structure (high level)
+## 📦 Project Structure (example)
+```plaintext
 /app
-/electron # Electron main process, app bootstrap
-/renderer # UI (React/Vue/etc. if used), assets
-/services # API clients (OpenAI, storage, etc.)
-/webrtc # signaling client & call helpers
-/db # SQL migrations / Prisma / knex
-/server # Node API (if packaged together)
-/shared # shared types, utils
+  /electron         # Electron main process, app bootstrap
+  /renderer         # UI, assets
+  /services         # API clients (OpenAI, storage, etc.)
+  /webrtc           # signaling client & call helpers
+  /db               # SQL migrations
+  /server           # Node API
+  /shared           # shared types, utils
 .env.example
 README.md
+
