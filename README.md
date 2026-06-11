@@ -1,5 +1,5 @@
 <h align="center">
-  <strong> Brain.exe
+  # Brain.exe
 </h>
 
 <p align="center">
