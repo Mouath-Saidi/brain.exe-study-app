@@ -1,4 +1,4 @@
-#Brain.exe
+# Brain.exe
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cc9324a9-312d-43d5-9347-38ff6b4dbfa3" alt="Brain.exe Banner" width="100%">
