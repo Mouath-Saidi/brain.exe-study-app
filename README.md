@@ -1,4 +1,6 @@
-# Brain.exe
+<h align="center">
+  Brain.exe
+</h>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cc9324a9-312d-43d5-9347-38ff6b4dbfa3" alt="Brain.exe Banner" width="100%">
@@ -243,10 +245,12 @@ Planned improvements include:
 
 ## 👤 Author
 
-**Tristan Abrahams**
+**Rolande Solomons**
+**Raeez Ahmed**
+**Mohamed Yusuf Kathree**
 
 ---
 
 ## 📄 License
 
-This project is currently under development. License information can be added later.
+This project is course work.
